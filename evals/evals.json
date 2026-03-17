@@ -1,0 +1,17 @@
+{
+  "skill_name": "meeting-notes",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "티로로 녹음한 회의 원문 파일이 있어요. 이걸 회의록으로 정리해서 docx로 만들어줘. 파일 경로는 /Users/minjoungsun/Desktop/skill-test/meeting-notes-workspace/test-inputs/sample1_product_meeting.txt 이야.",
+      "expected_output": "회의 일시, 참석자, 안건(2개), 논의내용, 결정사항(출시일 확정), 액션아이템(3개)이 포함된 .docx 파일 생성",
+      "files": ["/Users/minjoungsun/Desktop/skill-test/meeting-notes-workspace/test-inputs/sample1_product_meeting.txt"]
+    },
+    {
+      "id": 2,
+      "prompt": "회의 녹취 정리해줘. /Users/minjoungsun/Desktop/skill-test/meeting-notes-workspace/test-inputs/sample2_budget_meeting.txt 이 파일이야. docx로 만들어줘.",
+      "expected_output": "참석자(3명), 재무/마케팅/IT 예산 관련 논의내용, 결정사항, 액션아이템(담당자별 기한 포함)이 있는 .docx 파일 생성",
+      "files": ["/Users/minjoungsun/Desktop/skill-test/meeting-notes-workspace/test-inputs/sample2_budget_meeting.txt"]
+    }
+  ]
+}
